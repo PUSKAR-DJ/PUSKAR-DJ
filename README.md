@@ -1,7 +1,3 @@
-![PUSKAR-DJ — GitHub Profile Banner](./github_banner.jpg)
-
-
-
 <br clear="both">
 
 <h1 align="center">Hello World👋, I'm Puskar Saha</h1>
